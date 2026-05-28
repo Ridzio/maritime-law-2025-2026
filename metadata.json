@@ -1,0 +1,6 @@
+{
+  "name": "Maritime Law 2025-2026",
+  "description": "Интерактивный учебник и квалификационные тесты по ключевым изменениям в конвенциях MARPOL, SOLAS, STCW (ПДНВ) и Кодексу MASS на 2025-2026 годы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
